@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "userId": 1,
+    "autor": "Admin",
+    "texto": "Bem-vindos ao blog!",
+    "data": "2026-06-01"
+  },
+  {
+    "id": 2,
+    "userId": 2,
+    "autor": "Ana",
+    "texto": "Olá pessoal!",
+    "data": "2026-06-02"
+  },
+  {
+    "id": 3,
+    "userId": 1,
+    "autor": "ana",
+    "texto": "123",
+    "data": "16/06/2026"
+  }
+]

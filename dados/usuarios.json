@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "nome": "ana",
+    "email": "ana@teste.com",
+    "senha": "$2b$10$5IE5SoVc.d/IapdzLOTC7uflwdRDKVNJlfiwcazJoffKYFCXl4Vhu",
+    "role": "user"
+  },
+  {
+    "id": 2,
+    "nome": "max",
+    "email": "maxantonio@gmail.com",
+    "senha": "$2b$10$sUCIF88phYGWdX1Tj3Ombe/8crozhWRndThKjvYCmhjL9mNricKAi",
+    "role": "user"
+  }
+]
